@@ -29,7 +29,7 @@
 - **Frontend**: React 19, JavaScript (ES6+), Vite 8
 - **Styling**: Tailwind CSS v4, Lucide React Icons
 - **Backend & Database**: Supabase (PostgreSQL, Row Level Security, Auth, Storage)
-- **Deployment Configs**: Netlify (`_redirects`), Vercel (`vercel.json`)
+- **Deployment Configs**: Netlify (`netlify.toml`, `_redirects`), Render (`render.yaml`)
 
 ---
 
@@ -65,7 +65,8 @@ portal/
 │   ├── index.css                   # Global styles & Tailwind CSS imports
 │   └── main.jsx
 ├── .env.example                    # Environment variables template
-├── vercel.json                     # Vercel deployment configuration
+├── netlify.toml                    # Netlify deployment configuration
+├── render.yaml                     # Render deployment configuration (Blueprint)
 ├── vite.config.js
 └── package.json
 ```
