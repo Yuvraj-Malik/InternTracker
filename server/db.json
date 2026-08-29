@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "company": "Infosys",
+    "role": "Web Developer Intern",
+    "date": "2026-08-29",
+    "location": "Bengaluru, India (Hybrid)",
+    "link": "https://careers.infosys.com/jobs/101",
+    "status": "Applied",
+    "notes": "Applied through campus placement portal. OA cleared.",
+    "createdAt": "2026-08-29T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "company": "TCS",
+    "role": "Full Stack Intern",
+    "date": "2026-08-28",
+    "location": "Mumbai, India",
+    "link": "https://www.tcs.com/careers/internships",
+    "status": "Interview",
+    "notes": "Technical interview scheduled for Sept 2nd on MS Teams.",
+    "createdAt": "2026-08-28T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "company": "Wipro",
+    "role": "Software Intern",
+    "date": "2026-08-26",
+    "location": "Remote",
+    "link": "https://careers.wipro.com/job/204",
+    "status": "Shortlisted",
+    "notes": "Resume shortlisted. Waiting for HR scheduling email.",
+    "createdAt": "2026-08-26T09:15:00.000Z"
+  },
+  {
+    "id": 4,
+    "company": "Google",
+    "role": "SWE Intern 2027",
+    "date": "2026-08-20",
+    "location": "Hyderabad, India",
+    "link": "https://careers.google.com/jobs/results/123",
+    "status": "Selected",
+    "notes": "Offer letter received! Start date set for Jan 2027.",
+    "createdAt": "2026-08-20T16:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "company": "Amazon",
+    "role": "Cloud Engineer Intern",
+    "date": "2026-08-15",
+    "location": "Hyderabad, India",
+    "link": "https://amazon.jobs/en/jobs/405",
+    "status": "Rejected",
+    "notes": "Rejected post online assessment. Practice DP and Graphs for next time.",
+    "createdAt": "2026-08-15T11:20:00.000Z"
+  }
+]
